@@ -6,9 +6,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sondev81&label=Profile%20views&color=0e75b6&style=flat" alt="sondev81" /> </p>
 
-- 🌱 I’m currently learning **NextJS**
-
-- 💬 Ask me about **ReactJS, Angular**
+- 💬 Ask me about **ReactJS, Angular, NextJS, NestJS**
 
 - 📫 How to reach me **sondev811@gmail.com**
 
